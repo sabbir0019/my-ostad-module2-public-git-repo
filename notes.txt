@@ -1,0 +1,6 @@
+# Git Notes
+## Common Git Commands:
+- git init: Initialize repository
+- git add: Stage changes
+- git commit: Commit changes
+- git branch: Manage branches
